@@ -23,13 +23,23 @@ Consultancy firms and firms that mainly do GDPR compliance consultancy.
 Our proficiency extends to the realm of cybersecurity and information technology, making us well-equipped to address the emerging challenges stemming from the upcoming changes scheduled for early 2024.
 
 ## Key metrics
+* Active users
+* Clients that try and then buy our product
+* Efficiency of our tools(number of requests until resolve of issues)
+
+## Cost structure
+* Infrastructure
+* Marketing
+* (Sa vina si la noi baniii)
+
+## Revenue streams
+* Subscription plan plus package plan (Strict freemium)
 
 
-
-## Team:
+## Team
 * <p>Mihaita Catalin Pavel</p> 
 * <p>Cosmin Gamanusi</p>
 * <p>Camil Popa-Nica</p>
 
-## Contact:
+## Contact
 Contact us [@Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSc7vOmu9nxlJ0F1liZ3jm1jDi4E__XUh9TkAVT21m0Wxwh3uA/viewform?usp=sf_link)
