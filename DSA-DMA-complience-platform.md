@@ -1,4 +1,4 @@
-# DSA DMA complience platform PLACEHOLDER
+
 
 ## Team:
 Mihaita Catalin Pavel
