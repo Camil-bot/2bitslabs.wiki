@@ -1,12 +1,3 @@
-
-
-## Team:
-<p>Mihaita Catalin Pavel</p>
-<p>Cosmin Gamanusi</p>
-<p>Camil Popa-Nica</p>
-
-÷ contact form?(emails)
-
 ## The Problem
 
 The European Union is constantly changing their compliance regulations to keep up to date with the updates in the IT industry. Companies are sometimes overwhelmed by new set of rules and do not have an automated process to check whether or not theirs solutions are up to date.
@@ -28,3 +19,15 @@ Consultancy firms and firms that mainly do GDPR compliance consultancy.
 Expertise in the cyber security field and IT in general, being a fairly new problem that was brought by the latest changes that will take place in ealy 2024.
 
 ## Key metrics
+
+
+
+## Team:
+<p>Mihaita Catalin Pavel</p>
+<p>Cosmin Gamanusi</p>
+<p>Camil Popa-Nica</p>
+
+## Contact:
+Contact us [@Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSc7vOmu9nxlJ0F1liZ3jm1jDi4E__XUh9TkAVT21m0Wxwh3uA/viewform?usp=sf_link)
+
+÷ contact form?(emails)
