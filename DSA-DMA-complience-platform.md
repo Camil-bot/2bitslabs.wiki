@@ -1,9 +1,9 @@
 
 
 ## Team:
-Mihaita Catalin Pavel
-Cosmin Gamanusi
-Camil Popa-Nica
+<p>Mihaita Catalin Pavel</p>
+<p>Cosmin Gamanusi</p>
+<p>Camil Popa-Nica</p>
 
 ÷ contact form?(emails)
 
