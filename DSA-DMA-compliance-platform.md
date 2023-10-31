@@ -46,6 +46,7 @@ Our expertise is deeply rooted in cybersecurity and information technology, whic
 * <p>Mihaita Catalin Pavel - CEO</p> 
 * <p>Cosmin Gamanusi - COO</p>
 * <p>Camil Popa-Nica - CTO</p>
+* <p>Radu-Andrei Dumitrescu - Adviser</p>
 
 ## Contact
 Contact us [@Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSc7vOmu9nxlJ0F1liZ3jm1jDi4E__XUh9TkAVT21m0Wxwh3uA/viewform?usp=sf_link)
